@@ -104,3 +104,41 @@ function update(){const q=search.value.toLowerCase().trim();let count=0;cards.fo
 search.addEventListener('input',update);filters.forEach(b=>b.addEventListener('click',()=>{filters.forEach(x=>x.classList.remove('active'));b.classList.add('active');active=b.dataset.filter;update()}));document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',()=>{document.querySelectorAll('.nav a').forEach(x=>x.classList.remove('active'));a.classList.add('active')}));
 </script>
 </body></html>
+<footer style="background:#101321;color:#fff;padding:35px 20px;text-align:center;border-top:1px solid #42e8ff;margin-top:40px">
+
+<h2 style="color:#42e8ff">ZAVRON GAMES</h2>
+
+<p>Enter the next dimension of gaming.</p>
+
+<div style="margin:25px 0;display:flex;gap:20px;justify-content:center;flex-wrap:wrap">
+
+<a href="#about" style="color:#42e8ff">About Us</a>
+
+<a href="#contact" style="color:#42e8ff">Contact Us</a>
+
+<a href="#privacy" style="color:#42e8ff">Privacy Policy</a>
+
+</div>
+
+<section id="about" style="padding:15px">
+<h3>About Us</h3>
+<p>Zavron Games is a gaming platform where players can explore browser games and enjoy gaming experiences.</p>
+</section>
+
+<section id="contact" style="padding:15px">
+<h3>Contact Us</h3>
+<p>For questions or support, contact the Zavron Games website owner.</p>
+<p>Contact email: [Add your email address]</p>
+</section>
+
+<section id="privacy" style="padding:15px">
+<h3>Privacy Policy</h3>
+<p>Zavron Games respects visitor privacy. Our website may use cookies and third-party services. These services may collect information according to their own privacy policies.</p>
+<p>We will update this policy when website features or data practices change.</p>
+</section>
+
+<p style="color:#929bb3;font-size:12px">
+© 2026 Zavron Games. All Rights Reserved.
+</p>
+
+</footer>
